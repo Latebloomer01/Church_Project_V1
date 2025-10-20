@@ -35,8 +35,8 @@
 #      Categories (examples): Rent, Utilities, Maintenance, Supplies, Tithes, Miscellaneous
 #   7. list-expenses [--month YYYY-MM | --range YYYY-MM-DD YYYY-MM-DD] [--category <cat>]
 #
-# Liabilities
-#   8. show-liabilities [--all | --tithe | --mission | --vision]
+# Allocations
+#   8. show-allocations [--kind tithe|mission|vision|all]
 #      Shows monthly accruals by kind:
 #        - MAIN_CHURCH_TITHE
 #        - MAIN_CHURCH_MISSION

@@ -109,9 +109,8 @@ def cmd_add_member(name: str):
 
     rows.append({"id": next_id, "name": name, "active": "1"})
     save(MEMBERS_CSV, rows, MEMBER_FIELDS)
-    print(f"✅ Added member id={next_id}: {name}")
+    print(f"✅ Added member id = {next_id}: {name}")
     
-
 
 if args.cmd == "add-member":
     cmd_add_member(args.name)
