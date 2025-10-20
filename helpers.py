@@ -32,7 +32,7 @@
 #
 # Expenses
 #   6. add-expense <date YYYY-MM-DD> <category> <amount> [notes...]
-#      Categories (examples): Rent, Utilities, Maintenance, Supplies, Miscellaneous
+#      Categories (examples): Rent, Utilities, Maintenance, Supplies, Tithes, Miscellaneous
 #   7. list-expenses [--month YYYY-MM | --range YYYY-MM-DD YYYY-MM-DD] [--category <cat>]
 #
 # Liabilities
