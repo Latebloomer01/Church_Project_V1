@@ -1,3 +1,17 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+
+.DS_Store
+.AppleDouble
+.LSOverride
 ._*
+
+.vscode/
+.idea/
