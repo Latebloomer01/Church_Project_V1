@@ -1,3 +1,5 @@
 id,date,member_id,category,amount,notes
-T1,2025-10-09,1,Tithes,200.000000,
+T1,2025-10-09,1,Tithes,600.00,
 T2,2025-10-09,1,Tithes,200.00,
+T3,2025-11-01,1,Tithe,500.00,Sunday service
+T4,2025-11-02,1,Offering,100.00,Evening service

@@ -1,1 +1,3 @@
-period_month,kind,accrued_cents
+id,date,member_id,kind,amount,notes
+A1,2025-11-05,1,MAIN_CHURCH_MISSION,300.00,Mission fund
+A2,2025-11-06,1,MAIN_CHURCH_VISION,200.00,Vision fund
